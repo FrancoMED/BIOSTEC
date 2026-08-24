@@ -19,7 +19,7 @@ const Features = () => {
             <div class={styles.proof_label}>Reseña de Google</div>
           </div>
           <div class={styles.proof_item}>
-            <div class={styles.proof_number}>6</div>
+            <div class={styles.proof_number}>3</div>
             <div class={styles.proof_label}>Meses de garantía</div>
           </div>
         </div>

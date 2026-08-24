@@ -27,7 +27,7 @@ const FaqScreen = () => {
           <div class={styles.lp_faq_q}>¿Ofrecen garantía?</div>
           <div class={styles.lp_faq_a}>
             <strong>SÍ!</strong> Todas nuestras reparaciones y cambios de
-            pantalla con piezas originales cuentan con garantía de hasta 6
+            pantalla con piezas originales cuentan con garantía de hasta 3
             meses.
           </div>
         </div>
