@@ -48,11 +48,6 @@ const FeaturesPorts = () => {
             <strong>el presupuesto es totalmente gratuito:</strong> el cliente
             solo abona si el equipo tiene una solución efectiva.
           </p>
-
-          {/* <p className="margin-top: 1rem; font-size: 0.95rem; opacity: 0.9">
-            ✅ Orçamento detalhado antes de qualquer reparo
-            <br />✅ 6 meses de garantia incluída
-          </p> */}
         </div>
       </section>
     </>

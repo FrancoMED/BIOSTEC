@@ -34,7 +34,7 @@ const DiagnosticDiscs = () => {
                 Dificultad para acceder a documentos y fotos.
               </li>
             </ul>
-            <h3>Todos los servicios cuentan con una garantía de 6 meses</h3>
+            <h3>Todos los servicios cuentan con una garantía de 3 meses</h3>
           </div>
         </div>
       </div>

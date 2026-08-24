@@ -38,7 +38,7 @@ const DiagnosticOverheating = () => {
               Si ningún otro método resuelve el problema de sobrecalentamiento ,
               ofrecemos reparación electrónica de la placa base para corregir
               fallos en los sensores, el VRM y los circuitos de alimentación.
-              Todos los servicios cuentan con una garantía de 6 meses
+              Todos los servicios cuentan con una garantía de 3 meses
             </h3>
           </div>
         </div>

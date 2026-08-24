@@ -31,7 +31,7 @@ const Cards = () => {
         <div class={styles.container_card}>
           <div class={styles.feature_card}>
             <img src={garantia} alt="garantia" />
-            <h4>Garantía de 6 Meses</h4>
+            <h4>Garantía de 3 Meses</h4>
             <p>
               Todas las reparaciones están garantizadas. Si no se puede reparar,
               no paga el diagnóstico

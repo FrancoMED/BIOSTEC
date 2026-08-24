@@ -33,7 +33,7 @@ const DiagnosticKeyboard = () => {
                 </strong>{" "}
                 El equipo técnico está especializado en microsoldadura y
                 reparación de placas base de notebooks. Ofrecemos garantía de
-                hasta 6 meses en todos los trabajos realizados.
+                hasta 3 meses en todos los trabajos realizados.
               </li>
             </ul>
           </div>

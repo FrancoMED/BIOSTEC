@@ -9,7 +9,7 @@ import RelatedServices from "../../components/RelatedServices/RelatedServices.js
 const heroTexts = {
   title: "¿Tu teclado no funciona? ¡Lo reparamos con garantía!",
   subtitle:
-    "Teclas que no responden, letras borradas o líquido derramado — nosotros lo solucionamos. Reparamos o reemplazamos el teclado de tu notebook con garantía de hasta 6 meses y piezas originales.",
+    "Teclas que no responden, letras borradas o líquido derramado — nosotros lo solucionamos. Reparamos o reemplazamos el teclado de tu notebook con garantía de hasta 3 meses y piezas originales.",
 
   steps: [
     "🧾 Envíanos el modelo",

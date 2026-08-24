@@ -31,7 +31,7 @@ const DiagnosticStart = () => {
               </li>
             </ul>
             <h3>
-              Garantía de 6 meses en todas las reparaciones. Si no encontramos
+              Garantía de 3 meses en todas las reparaciones. Si no encontramos
               una solución para su equipo, no paga NADA.
             </h3>
           </div>

@@ -18,7 +18,7 @@ const FeaturesKeyboard = () => {
               className={`${styles.pricing_item}  ${styles.pricing_item_positive}`}
             >
               <strong>
-                ✅ Reemplazo profesional de teclado con garantía de 6 meses
+                ✅ Reemplazo profesional de teclado con garantía de 3 meses
               </strong>
               <small>
                 A partir de <span>$60.000 ARS</span>, dependiendo del modelo y
