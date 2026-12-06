@@ -1,7 +1,7 @@
 import React, { useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import styles from "./Footer.module.css";
-import logoBiostec from "../../assets/Images/logoBiostec.png";
+import logoNotefix from "../../assets/Images/logoNotefix.png";
 
 const Footer = () => {
   const location = useLocation();
@@ -20,7 +20,7 @@ const Footer = () => {
     <footer>
       <div>
         <div class={styles.footer_content}>
-          <img src={logoBiostec} alt="biostec" class={styles.footer_logo} />
+          <img src={logoNotefix} alt="notefix" class={styles.footer_logo} />
           {/* <div class={styles.footer_links}>
 						<a href="#servicios">Servicios</a>
 						<a href="#sobreNosotros">Sobre Nosotros</a>
@@ -47,7 +47,7 @@ const Footer = () => {
           </div>
 
           <p class={styles.footer_copy}>
-            © 2026 BiosTec - Todos los derechos reservados
+            © 2026 Notefix - Todos los derechos reservados
           </p>
         </div>
       </div>

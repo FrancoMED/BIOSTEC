@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import styles from "./Navbar.module.css";
-import LogoHeader from "../../assets/Images/logoBiostec.png";
+import LogoHeader from "../../assets/Images/logoNotefix.png";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -36,7 +36,7 @@ export default function Navbar() {
             <Link to="/" className="block">
               <img
                 src={LogoHeader}
-                alt="Logo biostec"
+                alt="Logo Notefix"
                 className={`h-15 relative left-2 ${styles.img_nav_link}`}
               />
             </Link>

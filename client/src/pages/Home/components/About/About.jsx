@@ -48,9 +48,9 @@ const About = () => {
 
           <div class={styles.instagram_box_v2}>
             <div class={styles.instagram_header}>
-              <img src={imageIG} alt="Instagram BiosTec" />
+              <img src={imageIG} alt="Instagram Notefix" />
               <div>
-                <h3>@Biostec.Oficial</h3>
+                <h3>@notefix.Oficial</h3>
                 <p>Vea nuestras reparaciones</p>
               </div>
             </div>
@@ -61,7 +61,7 @@ const About = () => {
               </p>
             </div>
             <Link
-              to="https://www.instagram.com/biostec.oficial/?hl=es"
+              to="https://www.instagram.com/notefix.oficial/"
               target="_blank"
               rel="noreferrer"
               class={styles.btn_instagram_v2}

@@ -101,11 +101,11 @@ const Contact = () => {
             <h4>Instagram</h4>
             <p>
               <a
-                href="https://www.instagram.com/biostec.oficial/?hl=es"
+                href="https://www.instagram.com/notefix.oficial/"
                 target="_blank"
                 rel="noreferrer"
               >
-                @Biostec.Oficial
+                @Notefix.Oficial
               </a>
             </p>
           </div>
