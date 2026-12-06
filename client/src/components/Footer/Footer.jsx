@@ -21,29 +21,10 @@ const Footer = () => {
       <div>
         <div class={styles.footer_content}>
           <img src={logoNotefix} alt="notefix" class={styles.footer_logo} />
-          {/* <div class={styles.footer_links}>
-						<a href="#servicios">Servicios</a>
-						<a href="#sobreNosotros">Sobre Nosotros</a>
-						<a href="#contacto">Contacto</a>
-						<a
-							href="https://links.infosquadbrasil.com"
-							target="_blank"
-							rel="noreferrer"
-						>
-							Cursos
-						</a>
-					</div> */}
           <div class={styles.footer_links}>
             <Link to="/#Servicios">Servicios</Link>
             <Link to="/#Sobre Nosotros">Sobre Nosotros</Link>
             <Link to="/#Contacto">Contacto</Link>
-            <Link
-              to="https://links.infosquadbrasil.com"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Cursos
-            </Link>
           </div>
 
           <p class={styles.footer_copy}>
