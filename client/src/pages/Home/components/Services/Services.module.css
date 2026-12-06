@@ -62,7 +62,7 @@
 
 .card_icon_blue {
 	background: #ebf3ff;
-	color: #007bff;
+	color: #72a7f6;
 }
 
 .problem_card h3 {
@@ -134,13 +134,13 @@
 }
 
 .btn_blue {
-	border-color: #007bff !important;
-	color: #007bff;
+	border-color: #72a7f6 !important;
+	color: #72a7f6;
 	background: white;
 }
 
 .btn_blue:hover {
-	background: #007bff;
+	background: #72a7f6;
 	color: white !important;
 }
 

@@ -15,7 +15,7 @@ const Services = () => {
 
           <div class={`flex justify-center w-full flex-wrap gap-4`}>
             {/* <!-- Reparación de notebooks --> */}
-            <div class="w-72 max-w-sm items-center px-2 xs:w-full md:w-6/13 lg:w-3/13">
+            <div class="w-72 max-w-sm items-center px-2 xs:w-full md:w-6/13 lg:w-4/13">
               <div class={styles.problem_card}>
                 <div class={styles.container_card_icon}>
                   <div class={`${styles.card_icon} ${styles.card_icon_red}`}>
@@ -66,7 +66,7 @@ const Services = () => {
             </div>
 
             {/* <!-- Placa madre --> */}
-            <div class="w-72 max-w-sm items-center px-2 xs:w-full md:w-6/13 lg:w-3/13">
+            <div class="w-72 max-w-sm items-center px-2 xs:w-full md:w-6/13 lg:w-4/13">
               <div class={styles.problem_card}>
                 <div class={styles.container_card_icon}>
                   <div class={`${styles.card_icon} ${styles.card_icon_orange}`}>
@@ -112,10 +112,10 @@ const Services = () => {
             </div>
 
             {/* <!-- Upgrades --> */}
-            <div class="w-72 max-w-sm items-center px-2 xs:w-full md:w-6/13 lg:w-3/13">
+            <div class="w-72 max-w-sm items-center px-2 xs:w-full md:w-6/13 lg:w-4/13">
               <div class={styles.problem_card}>
                 <div class={styles.container_card_icon}>
-                  <div class={`${styles.card_icon} ${styles.card_icon_green}`}>
+                  <div class={`${styles.card_icon} ${styles.card_icon_blue}`}>
                     <svg
                       width="28"
                       height="28"
@@ -130,14 +130,14 @@ const Services = () => {
                         cy="12"
                         r="11"
                         fill="none"
-                        stroke="#28A745"
+                        stroke="#72a7f6"
                         strokeWidth="2"
                       />
 
                       {/* <!-- Flecha --> */}
                       <path
                         d="M12 4 L5.5 10.5 H9 V17 H15 V10.5 H18.5 Z"
-                        fill="#28A745"
+                        fill="#72a7f6"
                       />
                       {/*  <!-- Línea inferior --> */}
                       <rect
@@ -145,12 +145,12 @@ const Services = () => {
                         y="18"
                         width="6"
                         height="1.5"
-                        fill="#28A745"
+                        fill="#72a7f6"
                       />
                     </svg>
                   </div>
                 </div>
-                <h3>Actualización</h3>
+                <h3>Actualización y Software</h3>
                 <text>Haga que su Notebook sea más rápida.</text>
                 <div class={styles.btn_list}>
                   <Link
@@ -158,21 +158,35 @@ const Services = () => {
                     class={styles.link}
                     onClick={() => window.scrollTo(0, 0)}
                   >
-                    <p class={styles.btn_green}>Reemplazar un HDD por un SSD</p>
+                    <p class={styles.btn_blue}>Reemplazar un HDD por un SSD</p>
                   </Link>
                   <Link
                     to="/ram"
                     class={styles.link}
                     onClick={() => window.scrollTo(0, 0)}
                   >
-                    <p class={styles.btn_green}>Ampliar memoria RAM</p>
+                    <p class={styles.btn_blue}>Ampliar memoria RAM</p>
+                  </Link>
+                  <Link
+                    to="/windows"
+                    class={styles.link}
+                    onClick={() => window.scrollTo(0, 0)}
+                  >
+                    <p class={styles.btn_blue}>Reinstalar Windows</p>
+                  </Link>
+                  <Link
+                    to="/drivers"
+                    class={styles.link}
+                    onClick={() => window.scrollTo(0, 0)}
+                  >
+                    <p class={styles.btn_blue}>Drivers Wi-Fi/Bluetooth</p>
                   </Link>
                 </div>
               </div>
             </div>
 
             {/* <!-- Software --> */}
-            <div class="w-72 max-w-sm items-center px-2 xs:w-full md:w-6/13 lg:w-3/13">
+            {/* <div class="w-72 max-w-sm items-center px-2 xs:w-full md:w-6/13 lg:w-3/13">
               <div class={styles.problem_card}>
                 <div class={styles.container_card_icon}>
                   <div class={`${styles.card_icon} ${styles.card_icon_blue}`}>
@@ -207,7 +221,7 @@ const Services = () => {
                   </Link>
                 </div>
               </div>
-            </div>
+            </div> */}
           </div>
         </div>
       </section>
