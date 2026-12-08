@@ -10,7 +10,7 @@
     box-sizing: border-box;
 }
 
-.lp_hero {
+/* .lp_hero {
     background: linear-gradient(135deg, #fff 0%, #e4efffe4 100%);
     border: 2px solid var(--lp-primary);
     border-radius: 20px;
@@ -30,7 +30,90 @@
     height: 100%;
     background: radial-gradient(120deg, var(--lp-primary), #b1cdf7);
     pointer-events: none;
+} */
+
+
+/* ------------------------ */
+
+
+
+/* Variables animables para mover los focos de luz en % por las 4 esquinas */
+@property --glow-x {
+    syntax: "<percentage>";
+    inherits: false;
+    initial-value: 0%;
 }
+
+@property --glow-y {
+    syntax: "<percentage>";
+    inherits: false;
+    initial-value: 0%;
+}
+
+.lp_hero {
+    --glow-x: 0%;
+    --glow-y: 0%;
+
+    border-radius: 20px;
+    padding: 2rem 1.5rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+
+    border: 2.5px solid transparent;
+
+    /* Capas 1 y 2 (padding-box): el sombreado celeste que se mueve junto con cada línea */
+    /* Capa 3 (padding-box): color base 100% uniforme (sin una esquina más blanca que la otra) */
+    /* Capas 4 y 5 (border-box): las dos líneas de luz celeste recorriendo los bordes */
+    background:
+        radial-gradient(circle 250px at var(--glow-x) var(--glow-y),
+            rgba(114, 167, 246, 0.22),
+            transparent 70%) padding-box,
+        radial-gradient(circle 250px at calc(100% - var(--glow-x)) calc(100% - var(--glow-y)),
+            rgba(114, 167, 246, 0.22),
+            transparent 70%) padding-box,
+        linear-gradient(#eaf3ff, #eaf3ff) padding-box,
+        radial-gradient(circle 220px at var(--glow-x) var(--glow-y),
+            #72a7f6 0%,
+            #8db5f0 40%,
+            transparent 75%) border-box,
+        radial-gradient(circle 220px at calc(100% - var(--glow-x)) calc(100% - var(--glow-y)),
+            #72a7f6 0%,
+            #8db5f0 40%,
+            #d6e6fc 75%,
+            #e2ecfc 100%) border-box;
+
+    animation: border_trace 6s linear infinite;
+}
+
+@keyframes border_trace {
+    0% {
+        --glow-x: 0%;
+        --glow-y: 0%;
+    }
+
+    25% {
+        --glow-x: 100%;
+        --glow-y: 0%;
+    }
+
+    50% {
+        --glow-x: 100%;
+        --glow-y: 100%;
+    }
+
+    75% {
+        --glow-x: 0%;
+        --glow-y: 100%;
+    }
+
+    100% {
+        --glow-x: 0%;
+        --glow-y: 0%;
+    }
+}
+
+/* -------------------- */
 
 .lp_urgency_badge {
     display: inline-flex;
