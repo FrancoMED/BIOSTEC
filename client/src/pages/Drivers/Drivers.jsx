@@ -4,7 +4,7 @@ import Hero from "../../components/Hero/Hero.jsx";
 import RelatedServices from "../../components/RelatedServices/RelatedServices.jsx";
 import FeaturesDrivers from "./components/FeaturesDrivers/FeaturesDrivers.jsx";
 import DiagnosticDrivers from "./components/DiagnosticDrivers/DiagnosticDrivers.jsx";
-import Faq from "../../components/Faq/Faq";
+import Faq from "../../components/Faq/Faq.jsx";
 import {
   driversFaq,
   heroTexts,
