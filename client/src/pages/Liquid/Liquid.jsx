@@ -13,8 +13,6 @@ const Liquid = () => {
       <Hero props={heroTexts} />
       <FeaturesLiquid />
       <DiagnosticLiquid />
-      {/* <FaqLiquid /> */}
-
       <Faq items={liquidFaq} />
       <RelatedServices props={relatedServicesContent} />
     </div>
