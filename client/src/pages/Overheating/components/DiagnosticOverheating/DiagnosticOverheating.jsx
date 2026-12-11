@@ -1,6 +1,6 @@
 import React from "react";
 import styles from "./DiagnosticOverheating.module.css";
-import image from "../../../../assets/Images/sobrecalentamiento.jpg";
+import image from "../../../../assets/Images/sobrecalentamiento.webp";
 
 const DiagnosticOverheating = () => {
   return (

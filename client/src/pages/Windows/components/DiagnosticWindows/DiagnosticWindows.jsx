@@ -1,6 +1,6 @@
 import React from "react";
 import styles from "./DiagnosticWindows.module.css";
-import image from "../../../../assets/Images/windows.jpg";
+import image from "../../../../assets/Images/windows.webp";
 
 const DiagnosticWindows = () => {
   return (

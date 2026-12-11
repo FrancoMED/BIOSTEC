@@ -1,6 +1,6 @@
 import React from "react";
 import styles from "./Backup.module.css";
-import image from "../../../../assets/Images/backup.jpg";
+import image from "../../../../assets/Images/backup.webp";
 
 const Backup = () => {
   return (

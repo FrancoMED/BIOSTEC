@@ -1,6 +1,6 @@
 import React from "react";
 import styles from "./DiagnosticKeyboard.module.css";
-import image from "../../../../assets/Images/teclado-notebook.jpg";
+import image from "../../../../assets/Images/teclado-notebook.webp";
 
 const DiagnosticKeyboard = () => {
   return (

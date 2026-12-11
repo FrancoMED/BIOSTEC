@@ -1,7 +1,7 @@
 import React, { useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import styles from "./Footer.module.css";
-import logoNotefix from "../../assets/Images/logoNotefix.png";
+import logoNotefix from "../../assets/Images/logoNotefix.webp";
 
 const Footer = () => {
   const location = useLocation();

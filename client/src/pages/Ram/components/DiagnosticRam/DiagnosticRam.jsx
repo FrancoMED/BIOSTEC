@@ -1,6 +1,6 @@
 import React from "react";
 import styles from "./DiagnosticRam.module.css";
-import image from "../../../../assets/Images/ram.jpg";
+import image from "../../../../assets/Images/ram.webp";
 
 const DiagnosticRam = () => {
   return (

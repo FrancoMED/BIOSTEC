@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import styles from "./Navbar.module.css";
-import LogoHeader from "../../assets/Images/logoNotefix.png";
+import LogoHeader from "../../assets/Images/logoNotefix.webp";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);

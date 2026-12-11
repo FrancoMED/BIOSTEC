@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import styles from "./Banner.module.css";
-import home from "../../../../assets/Images/homeNotefix.jpg";
+import home from "../../../../assets/Images/homeNotefix.webp";
 
 const Banner = () => {
   return (

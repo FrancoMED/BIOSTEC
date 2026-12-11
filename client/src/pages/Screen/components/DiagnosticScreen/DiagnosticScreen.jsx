@@ -1,6 +1,6 @@
 import React from "react";
 import styles from "./DiagnosticScreen.module.css";
-import image from "../../../../assets/Images/pantalla-rota.jpg";
+import image from "../../../../assets/Images/pantalla-rota.webp";
 
 const DiagnosticScreen = () => {
   return (

@@ -1,6 +1,6 @@
 import React from "react";
 import styles from "./DiagnosticHinges.module.css";
-import image from "../../../../assets/Images/bisagra.jpg";
+import image from "../../../../assets/Images/bisagra.webp";
 
 const DiagnosticHinges = () => {
   return (

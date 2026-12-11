@@ -1,8 +1,8 @@
 import React from "react";
 import styles from "./Cards.module.css";
-import reloj from "../../../../assets/Images/reloj.jpg";
-import garantia from "../../../../assets/Images/garantia.jpg";
-import micro from "../../../../assets/Images/micro.jpg";
+import reloj from "../../../../assets/Images/reloj.webp";
+import garantia from "../../../../assets/Images/garantia.webp";
+import micro from "../../../../assets/Images/micro.webp";
 
 const Cards = () => {
   return (

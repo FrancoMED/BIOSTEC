@@ -1,6 +1,6 @@
 import React from "react";
 import styles from "./DiagnosticPorts.module.css";
-import image from "../../../../assets/Images/hdmi.jpg";
+import image from "../../../../assets/Images/hdmi.webp";
 
 const DiagnosticPorts = () => {
   return (

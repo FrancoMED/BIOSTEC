@@ -1,6 +1,6 @@
 import React from "react";
 import styles from "./CompatibilityRam.module.css";
-import image from "../../../../assets/Images/ram_compatible.jpg";
+import image from "../../../../assets/Images/ram_compatible.webp";
 
 const CompatibilityRam = () => {
   return (

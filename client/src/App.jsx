@@ -18,7 +18,7 @@ import Drivers from "./pages/Drivers/Drivers.jsx";
 
 function App() {
   return (
-    <div className="App">
+    <div id="Inicio" className="App">
       <NavBar />
       <Routes>
         <Route exact path="/" element={<Home />} />

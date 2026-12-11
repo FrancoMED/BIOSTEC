@@ -1,6 +1,6 @@
 import React from "react";
 import styles from "./DiagnosticDiscs.module.css";
-import image from "../../../../assets/Images/ssd.jpg";
+import image from "../../../../assets/Images/ssd.webp";
 
 const DiagnosticDiscs = () => {
   return (

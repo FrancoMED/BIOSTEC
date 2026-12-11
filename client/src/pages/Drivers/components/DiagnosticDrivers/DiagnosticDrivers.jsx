@@ -1,6 +1,6 @@
 import React from "react";
 import styles from "./DiagnosticDrivers.module.css";
-import image from "../../../../assets/Images/components.png";
+import image from "../../../../assets/Images/components.webp";
 
 const DiagnosticDrivers = () => {
   return (

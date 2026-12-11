@@ -1,6 +1,6 @@
 import React from "react";
 import styles from "./DiagnosticLiquid.module.css";
-import image from "../../../../assets/Images/corto-mother.jpg";
+import image from "../../../../assets/Images/corto-mother.webp";
 
 const DiagnosticLiquid = () => {
   return (

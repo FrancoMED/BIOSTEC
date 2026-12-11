@@ -1,6 +1,6 @@
 import React from "react";
 import styles from "./DiagnosticStart.module.css";
-import image from "../../../../assets/Images/chip.jpg";
+import image from "../../../../assets/Images/chip.webp";
 
 const DiagnosticStart = () => {
   return (
