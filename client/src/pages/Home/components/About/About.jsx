@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import styles from "./About.module.css";
-import imageIG from "../../../../assets/Images/IG.webp";
+import imageIG from "../../../../assets/Images/ig.webp";
 
 const About = () => {
   return (
