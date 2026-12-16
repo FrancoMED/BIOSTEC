@@ -23,7 +23,7 @@ const Hero = ({ props }) => {
           target="_blank"
           rel="noreferrer"
         >
-          Cominucate con nosotros AHORA!
+          Comunicate con nosotros AHORA!
         </a>
       </div>
       <div class={styles.lp_urgency_badge}>Respuesta en menos de 5 minutos</div>
